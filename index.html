@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Word Ladder</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>🪜 Word Ladder</h1>
+      <p id="mode-label" class="mode-label">Daily Puzzle</p>
+    </header>
+
+    <div class="stats-bar">
+      <div class="stat"><span id="streak-val">0</span><label>streak</label></div>
+      <div class="stat"><span id="wins-val">0</span><label>wins</label></div>
+    </div>
+
+    <main>
+      <div class="target-line">
+        Reach <strong id="target-word">TARGET</strong>, one letter at a time.
+      </div>
+
+      <div id="ladder" class="ladder"></div>
+
+      <form id="guess-form" class="guess-form">
+        <input id="word-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="next word..." />
+        <button type="submit">Add</button>
+      </form>
+
+      <div id="message" class="message"></div>
+
+      <div class="controls">
+        <button id="undo-btn" type="button">Undo</button>
+        <button id="hint-btn" type="button">Hint 💡</button>
+        <button id="restart-btn" type="button">Restart</button>
+        <button id="practice-btn" type="button">New Practice Puzzle</button>
+      </div>
+
+      <div id="win-banner" class="win-banner hidden">
+        <h2>🎉 Solved!</h2>
+        <p id="win-stats"></p>
+        <button id="share-btn" type="button">Copy Result 📋</button>
+      </div>
+    </main>
+
+    <footer>
+      <p>Change one letter at a time. Every step must be a real word.</p>
+    </footer>
+  </div>
+
+  <script src="words.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
